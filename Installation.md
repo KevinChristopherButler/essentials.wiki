@@ -2,7 +2,7 @@ This is the installation page of GitHub-essentials.
 
 # Getting Started
 
-Here's how to get started. For alternative methods go [[here|Installation#alternative-meths]]
+Here's how to get started. For alternative methods go [[here|Installation#alternative-methods]]
 
 # Contribute
 

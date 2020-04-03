@@ -9,7 +9,8 @@ Reading the Roll of Honour:
 I'd say.
 > I used to know his father well.
 > Yes, we've lost heavily in this last scrap.
-And when the war is done and youth stone dead,
-I'd toddle safely home and die - in bed.
+
+    And when the war is done and youth stone dead,
+    I'd toddle safely home and die - in bed.
 _**Siegfried Sassoon**_
 

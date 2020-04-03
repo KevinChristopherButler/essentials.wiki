@@ -7,6 +7,23 @@ Here's how to get started. For alternative methods go [[here|Installation#altern
 # Contribute
 
 For contributions, see the [[Contributing]] guide.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
+Some useless text.
 
 # Alternative Methods
 
